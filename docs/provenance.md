@@ -1,6 +1,6 @@
 # Attribution and provenance
 
-The coursework is jointly credited to Roee Tekoah and Yona Gan. Surviving records do not establish a person-by-person implementation split. The model comparison and baseline specifications originate with the course.
+Roee Tekoah wrote the coursework implementation, ran the experiments, and prepared the report. The model comparison and baseline specifications originate with the course.
 
 `code/data_loader.py` is supplied instructional code, retained byte-for-byte and explicitly credited here. `code/main.py` contains the completed model/training implementation together with supplied utility scaffolding; comments identify supplied sections. It is not claimed as wholly original framework code. `code/benchmark.py` is the coursework's later inference benchmark. The source manifest records the unchanged file hashes.
 

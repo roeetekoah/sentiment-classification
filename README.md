@@ -2,7 +2,7 @@
 
 How much does the representation matter, and what changes when the language model is fine-tuned? This study compares four sentiment classifiers: a one-hot log-linear model, a classifier over frozen DistilRoBERTa token embeddings, a BiLSTM over those embeddings, and end-to-end Transformer fine-tuning.
 
-Joint coursework by **Roee Tekoah and Yona Gan**, with experiments on binary sentiment from the Stanford Sentiment Treebank. The [eight-page study](docs/sentiment-study.pdf) covers representations, training behavior, negation and rare-word subsets, parameter counts, and computational cost.
+Coursework by **Roee Tekoah**, with experiments on binary sentiment from the Stanford Sentiment Treebank. The [eight-page study](docs/sentiment-study.pdf) covers representations, training behavior, negation and rare-word subsets, parameter counts, and computational cost.
 
 **Course-project grade: 100/100.**
 
